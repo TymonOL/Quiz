@@ -53,6 +53,20 @@ namespace Quiz
                 "zad2.jpg"
             ));
 
+            // Moje pytanie 
+            listaPytan.Add(new Pytania(
+                "Która planeta w Układzie Słonecznym jest najgorętsza?",
+                new string[]
+                {
+                    "Wenus.",
+                    "Merkury.",
+                    "Mars."
+                },
+                4,
+                "zad2.jpg"
+                ));
+
+
             WyswietlPytanie();
         }
 
