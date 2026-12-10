@@ -49,12 +49,12 @@
                     />
 
                 <RadioButton
-                    x:Name="Odpowiedz3"
-                    GroupName="Odpowiedzi"
-                    Content="Na Wielkiej Rycerzowej"
-                    FontSize="16" 
-                    TextColor="White"
-                    />
+                  x:Name="Odpowiedz3"
+                  GroupName="Odpowiedzi"
+                  Content="Na Wielkiej Rycerzowej."
+                  FontSize="16"
+                  TextColor="White" />
+
 
             </VerticalStackLayout>
 

@@ -5,6 +5,8 @@ namespace Quiz
 {
     public partial class MainPage : ContentPage
     {
+        const string Szlak = "TR-58";
+
         List<Pytania> listaPytan = new List<Pytania>();
 
         int numerPytania = 0;
@@ -62,7 +64,7 @@ namespace Quiz
                     "Merkury.",
                     "Mars."
                 },
-                4,
+                1,
                 "zad2.jpg"
                 ));
 
@@ -97,13 +99,13 @@ namespace Quiz
                 punkty++;
             }
 
-            if (Odpowiedz2.IsChecked == true &&
+            if (Odpowiedz2.IsChecked &&
                 aktualnePytanie.PoprawnaOdpowiedz == 2)
             {
                 punkty++;
             }
 
-            if (Odpowiedz3.IsChecked == true &&
+            if (Odpowiedz3.IsChecked &&
                 aktualnePytanie.PoprawnaOdpowiedz == 3)
             {
                 punkty++;
@@ -117,6 +119,11 @@ namespace Quiz
             }
             else
             {
+                await DisplayAlert(
+                    "Koniec quizu",
+                    $"Liczba zdobytych punktów: {punkty}",
+                    "OK"
+                );
 
                 numerPytania = 0;
 
