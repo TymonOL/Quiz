@@ -1,0 +1,74 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="Quiz.MainPage">
+
+    <ScrollView>
+        <VerticalStackLayout
+            Padding="30,0"
+            Spacing="25"
+            BackgroundColor="#2E7CB8"
+            >
+            
+            <Image
+                x:Name="ObrazPytania"
+                Source="zad1.jpg"
+                HeightRequest="230"
+                WidthRequest="300"
+                Aspect="AspectFit"
+                HorizontalOptions="Center" />
+
+            <Label
+                x:Name="TrescPytania"
+                Text="Które to schronisko?"
+                FontSize="20"
+                TextColor="White"
+                HorizontalTextAlignment="Center"
+                HorizontalOptions="Center" />
+
+            <VerticalStackLayout
+                Spacing="10"
+                HorizontalOptions="Start">
+
+
+                <RadioButton
+                    x:Name="Odpowiedz1"
+                   GroupName="Odpowiedzi"
+                   Content="Na Rysiance."
+                   FontSize="16"
+                    TextColor="White"
+                   FlowDirection="LeftToRight" />
+               
+
+                <RadioButton
+                    x:Name="Odpowiedz2"
+                    GroupName="Odpowiedzi"
+                    Content="Na Wielkiej Raczy"
+                    FontSize="16"
+                    TextColor="White"
+                    />
+
+                <RadioButton
+                    x:Name="Odpowiedz3"
+                    GroupName="Odpowiedzi"
+                    Content="Na Wielkiej Rycerzowej"
+                    FontSize="16" 
+                    TextColor="White"
+                    />
+
+            </VerticalStackLayout>
+
+            <Button
+                Text="DALEJ"
+                FontSize="16"
+                TextColor="White"
+                BackgroundColor="#205B8A"
+                HorizontalOptions="Center"
+                WidthRequest="160" 
+                Clicked="Dalej_Clicked"
+                />
+
+        </VerticalStackLayout>
+    </ScrollView>
+
+</ContentPage>
